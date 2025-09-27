@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Certified blockchain developer (CBD)",
+    "source": "Blockchain Council",
+    "link": "https://www.blockchain-council.org/certifications/certified-blockchain-developer/",
+    "issued": "2020-07-15",
+    "expired": "2023-07-15"
+  },
+  {
+    "name": "Certified Blockchain Solution Architect (CBSA)",
+    "source": "Blockchain Training Alliance",
+    "link": "https://blockchaintrainingalliance.com/products/cbsa",
+    "issued": "2023-08-01",
+    "expired": ""
+  },
+  {
+    "name": "Certified Ethereum Developer (CED)",
+    "source": "Blockchain Council",
+    "link": "https://www.blockchain-council.org/certifications/certified-ethereum-developer",
+    "issued": "2023-08-01",
+    "expired": ""
+  },
+  {
+    "name": "Certified Blockchain Security Professional (CBSP)",
+    "source": "Blockchain Council",
+    "link": "https://www.blockchain-council.org/certifications/certified-blockchain-security-professional-training/",
+    "issued": "2023-02-01",
+    "expired": ""
+  }
+]
